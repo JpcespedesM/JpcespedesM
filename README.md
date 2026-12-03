@@ -1,107 +1,84 @@
-# 👋 Hi, I'm Juan Paulo Céspedes
+# Hi, I'm Juan Paulo Céspedes 👋
 
-**Software Development Engineer | Backend & Data | Cloud & DevOps**
+**Software Engineer · Backend & Data · Building LLM applications**
 
-I'm a **Software Development Engineer** and **Systems and Computing Engineer** from Colombia, focused on building reliable software, data processing systems, and cloud-based solutions.
+I'm a Systems and Computing Engineer from Colombia who builds data pipelines and backend services in Python on AWS. I'm now focused on **AI engineering**: taking LLM applications from prototype to production, with structured outputs, evaluation and reliable data pipelines behind them.
 
-My current work involves **Python, ETL pipelines, backend services, APIs, asynchronous and parallel processing, Docker, and AWS**. I enjoy solving performance and scalability challenges and turning complex data workflows into reliable, maintainable systems.
-
-I also have previous experience with **C#/.NET, Blazor, MAUI, and frontend development**, which gives me a broad understanding of full-stack application development.
-
-I'm currently expanding my knowledge in **AI engineering, distributed systems, cloud architecture, and DevOps**, with a particular interest in building scalable and intelligent software systems.
+I'm open to **remote roles** with international teams.
 
 ---
 
-## 🚀 Technologies & Tools
+## 🔭 Featured project
 
-### Backend & Data
+### [LLM Job Posting Extractor](https://github.com/JpcespedesM/AI-research-assistant)
+
+Extracts structured data from job postings (title, company, required and nice-to-have skills, seniority, remote) using an LLM with structured output and Pydantic validation, and measures its accuracy with an automated evaluation pipeline.
+
+- **F1 = 0.77** on job postings never used while building the prompts, with 3 runs per posting.
+- Four versioned prompts, each measured against hand-labeled answers.
+- Synonym normalization and deduplication in code, covered by `pytest`.
+- Caught a 20-point gap between the postings used to tune the prompts and new ones.
+
+`Python` `Gemini API` `Pydantic` `pytest`
+
+---
+
+## 💼 What I do
+
+**Software Development Engineer, Global Network Solutions** · Jul 2025 – present
+
+- Python ETL pipelines for high-volume data, with parallel and asynchronous processing.
+- Backend services and APIs for data ingestion, validation and transformation.
+- Containerized workflows with Docker, deployed on AWS.
+
+**Software Engineer (Junior), CMSoftLutions** · Sep 2024 – Jul 2025
+
+- Applications in C# and .NET with Blazor and MAUI, and SQL Server optimization.
+
+---
+
+## 🛠 Tech stack
+
+**AI & LLMs**
+
+![LLM APIs](https://img.shields.io/badge/-LLM%20APIs-412991?style=flat)
+![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?logo=pydantic&logoColor=white&style=flat)
+![pytest](https://img.shields.io/badge/-pytest-0A9EDC?logo=pytest&logoColor=white&style=flat)
+
+**Backend & Data**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![C#](https://img.shields.io/badge/-C%23-239120?logo=csharp&logoColor=white&style=flat)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=dotnet&logoColor=white&style=flat)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white&style=flat)
+![C#](https://img.shields.io/badge/-C%23-239120?logo=csharp&logoColor=white&style=flat)
+![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=dotnet&logoColor=white&style=flat)
 
-### Frontend
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?logo=typescript&logoColor=white&style=flat)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat)
-
-### Cloud & DevOps
+**Cloud & DevOps**
 
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white&style=flat)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
 
-### Engineering
-
-- ETL & data processing
-- REST APIs
-- Asynchronous & parallel processing
-- Database optimization
-- Process automation
-- Containerized applications
-- Agile development
+**Frontend:** TypeScript, JavaScript
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently learning
 
-- **AI Engineering** — LLM applications and AI-powered software systems
-- **Distributed Systems** — asynchronous workflows, scalability, and reliability
-- **DevOps & Cloud** — CI/CD, containerized services, and cloud infrastructure
-- **Backend Architecture** — scalable APIs and production-grade services
-
----
-
-## 💼 Professional Experience
-
-### Software Development Engineer — Global Network Solutions
-
-**July 2025 – Present**
-
-- Designing and optimizing **Python ETL pipelines** for high-volume data processing.
-- Implementing **parallel and asynchronous processing** to improve pipeline performance.
-- Building backend services and APIs for data ingestion, validation, and transformation.
-- Developing data integration workflows supporting internal operations and customer-facing applications.
-- Containerizing workflows with **Docker** and participating in deployments on **AWS**.
-
-### Software Engineer (Junior) — CMSoftLutions
-
-**September 2024 – July 2025**
-
-- Developed applications using **C# and .NET**.
-- Built interfaces using **Blazor and MAUI** for multiple devices.
-- Managed and optimized **SQL Server** databases.
-- Collaborated in agile development teams through code reviews and planning.
+- **RAG and semantic search:** embeddings, vector databases, retrieval evaluation
+- **AI agents:** tool use and the Model Context Protocol (MCP)
+- **LLMOps:** observability, cost control and deploying LLM services on AWS
 
 ---
 
-## 🛠 What I Enjoy Building
+## 🎓 Education & certifications
 
-I'm particularly interested in projects involving:
-
-- Backend systems and API design
-- Data processing and ETL pipelines
-- Asynchronous and distributed workflows
-- Cloud-native applications
-- AI-powered software
-- Performance and process optimization
-- Developer tools and automation
-
----
-
-## 🤝 Open Source & Collaboration
-
-I'm always interested in collaborating on **backend, data, cloud, and AI-related projects**.
-
-If you're building something interesting, feel free to reach out!
+- B.S. in Systems and Computing Engineering, Pontificia Universidad Javeriana Cali (2026)
+- AWS Certified Cloud Practitioner
 
 ---
 
 ## 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/juan-paulo-cespedes/)
-[![Email](https://img.shields.io/badge/-Email-red?logo=gmail&logoColor=white&style=flat)](mailto:jpcespedes@hotmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat)](https://github.com/JpcespedesM)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/juan-paulo-cespedes/)
+[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat)](mailto:jpcespedes@hotmail.com)
